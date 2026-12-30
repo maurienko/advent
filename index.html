@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>печиво з передбаченнями від освітдепу</title>
+<meta name="claude:search" content="Новорічна сторінка з дванадцятьма печивками-передбаченнями для студентів. Обираєш печиво, воно розламується й показує передбачення на 2027 рік. Темно-зелений святковий вигляд.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Unbounded:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#101c1a;--card:#1f4a39;--fg:#fff;--ac:#00d26a;--paper:#fff8e8;--ink:#14231d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);min-height:100vh;font:14px Unbounded,system-ui,sans-serif;text-align:center}
+h1 span{display:block;font:400 2.6rem 'Marck Script',cursive;color:var(--ac);margin-top:-6px}
+#g button{background:linear-gradient(45deg,#001a0b,#00793a 55%,#00c95f)!important;box-shadow:0 0 0 7px #1f4a39;margin:4px}
+main{max-width:520px;margin:auto;padding:24px 16px}
+h1{font-size:1.7rem;margin:0 0 4px}
+p{margin:0 0 18px;opacity:.8}
+#g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#g button{aspect-ratio:1;font-size:2.6rem;background:var(--card);border:0;border-radius:20px;cursor:pointer}
+dialog{border:0;border-radius:24px;background:var(--card);color:var(--fg);width:min(360px,86vw);padding:24px}
+dialog::backdrop{background:#000b}
+#e{font-size:4rem}
+#t{background:var(--paper);color:var(--ink);border-radius:8px;padding:18px;font-size:1.2rem;font-weight:700;margin:14px 0;opacity:1}
+#x{font:inherit;font-weight:700;background:var(--ac);color:#03140b;border:0;border-radius:12px;padding:12px 24px}
+#g{gap:22px;max-width:360px;margin:30px auto!important}
+#g button{margin:0!important;padding:0;width:100%;border-radius:18px!important}
+h1{font-size:2rem!important;line-height:1.1}
+h1 span{margin-top:-14px!important;position:relative}
+.top{font-size:.75rem;margin-bottom:22px;opacity:1}
+</style>
+</head>
+<body>
+<main>
+<p class="top">FIT 2026</p>
+<h1>OSVIT DEP<span>Advent</span></h1>
+<p>твоє печиво на 2027</p>
+<p>обирай одне. серцем, не методом перебору</p>
+<div id="g"></div>
+<p style="margin-top:24px">OSVIT DEP</p>
+</main>
+<dialog id="d"><div id="e">🥠</div><p id="t"></p><p>скринь і кидай у чат групи</p><button id="x">закрити</button></dialog>
+<script>
+const P=['спочатку буде «шо відбувається», а потім все вийде','сесія буде не така страшна, як здається','знайдуться свої люди, з ними буде легко','рік буде добрий до тебе, чесно','те, як ти стараєшся, помітять','з’явиться щось, від чого знову горітимуть очі','встигнеш і вчитися, і жити','крута можливість прилетить, коли не чекатимеш','те, що зараз лякає, потім здасться дрібницею','у тебе буде за що собою пишатися','можна потроху, ти все одно рухаєшся','все буде ок, а може й краще'];
+const g=document.getElementById('g');
+P.forEach((_,i)=>{const b=document.createElement('button');b.textContent='🥠';b.setAttribute('aria-label','печиво '+(i+1));b.onclick=()=>{t.textContent=P[i];d.showModal()};g.append(b)});
+x.onclick=()=>d.close();
+</script>
+</body>
+</html>
